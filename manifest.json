@@ -1,0 +1,36 @@
+{
+  "updated_utc": "2026-12-26 10:13:48 UTC",
+  "qc_mode": "imd",
+  "scans": {
+    "rawc": {
+      "filename": "VSK261226090051.RAWC.gz",
+      "ist_time": "2026-12-26 14:30:51 IST",
+      "utc_time": "2026-12-26 09:00:51 UTC"
+    },
+    "rawb": {
+      "filename": "datafile.RAWB",
+      "ist_time": "2026-12-26 15:42:02 IST",
+      "utc_time": "2026-12-26 10:12:02 UTC"
+    }
+  },
+  "files": [
+    "basemap_rawb_dark.png",
+    "basemap_rawb_sat.png",
+    "basemap_rawb_topo.png",
+    "basemap_rawc_dark.png",
+    "basemap_rawc_sat.png",
+    "basemap_rawc_topo.png",
+    "rawb_maxz.json",
+    "rawb_ppiz.json",
+    "rawb_vol3d.json",
+    "rawc_cappi.json",
+    "rawc_etop.json",
+    "rawc_maxz.json",
+    "rawc_pac.json",
+    "rawc_ppiv.json",
+    "rawc_ppiw.json",
+    "rawc_ppiz.json",
+    "rawc_sri.json",
+    "rawc_vol3d.json"
+  ]
+}
